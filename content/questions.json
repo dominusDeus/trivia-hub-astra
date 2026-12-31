@@ -1,0 +1,238 @@
+[
+  {
+    "id": "mix-01",
+    "pack": "mix",
+    "category": "Art",
+    "prompt": "Who painted The Starry Night?",
+    "correct": "Vincent van Gogh",
+    "other": [
+      "Claude Monet",
+      "Edvard Munch",
+      "Paul Cézanne"
+    ],
+    "source": "https://www.moma.org/collection/works/79802"
+  },
+  {
+    "id": "mix-02",
+    "pack": "mix",
+    "category": "Sport",
+    "prompt": "In tennis, how many points does “love” mean?",
+    "correct": "Zero",
+    "other": [
+      "One",
+      "Two",
+      "Three"
+    ],
+    "source": "https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html"
+  },
+  {
+    "id": "mix-03",
+    "pack": "mix",
+    "category": "Books",
+    "prompt": "Who wrote the novel Frankenstein?",
+    "correct": "Mary Shelley",
+    "other": [
+      "Jane Austen",
+      "Charlotte Brontë",
+      "Bram Stoker"
+    ],
+    "source": "https://www.gutenberg.org/ebooks/84"
+  },
+  {
+    "id": "mix-04",
+    "pack": "mix",
+    "category": "Science",
+    "prompt": "Which metal has the chemical symbol Au?",
+    "correct": "Gold",
+    "other": [
+      "Silver",
+      "Aluminium",
+      "Copper"
+    ],
+    "source": "https://periodic-table.rsc.org/element/79/gold"
+  },
+  {
+    "id": "mix-05",
+    "pack": "mix",
+    "category": "Geography",
+    "prompt": "Which city is the capital of Australia?",
+    "correct": "Canberra",
+    "other": [
+      "Sydney",
+      "Melbourne",
+      "Perth"
+    ],
+    "source": "https://www.nca.gov.au/about-us/what-we-do"
+  },
+  {
+    "id": "mix-06",
+    "pack": "mix",
+    "category": "Wildlife",
+    "prompt": "Bats are the only mammals capable of powered flight.",
+    "correct": "True",
+    "other": [],
+    "source": "https://home.nps.gov/subjects/bats/how-bats-fly.htm"
+  },
+  {
+    "id": "mix-07",
+    "pack": "mix",
+    "category": "History",
+    "prompt": "Which country gave the Statue of Liberty to the US?",
+    "correct": "France",
+    "other": [
+      "Italy",
+      "Spain",
+      "Canada"
+    ],
+    "source": "https://home.nps.gov/stli/learn/historyculture/the-french-connection.htm"
+  },
+  {
+    "id": "mix-08",
+    "pack": "mix",
+    "category": "Landmarks",
+    "prompt": "At the UK Parliament, what is nicknamed Big Ben?",
+    "correct": "The Great Bell",
+    "other": [
+      "The clock face",
+      "The minute hand",
+      "The pendulum"
+    ],
+    "source": "https://www.parliament.uk/visiting/online-tours/virtualtours/bigben-tour/big-ben-podcast/"
+  },
+  {
+    "id": "mix-09",
+    "pack": "mix",
+    "category": "Wildlife",
+    "prompt": "Platypuses give birth to live young.",
+    "correct": "False",
+    "other": [],
+    "source": "https://australian.museum/learn/species-identification/ask-an-expert/what-is-a-mammal/"
+  },
+  {
+    "id": "mix-10",
+    "pack": "mix",
+    "category": "Games",
+    "prompt": "How many individual playing squares are on a standard chessboard?",
+    "correct": "64",
+    "other": [
+      "48",
+      "72",
+      "100"
+    ],
+    "source": "https://arbiters.fide.com/wp-content/uploads/Publications/Manual/Arbiters_Manual_2025.pdf#page=18"
+  },
+  {
+    "id": "sky-01",
+    "pack": "sky",
+    "category": "Space",
+    "prompt": "Which planet has the shortest day in our solar system?",
+    "correct": "Jupiter",
+    "other": [
+      "Saturn",
+      "Mercury",
+      "Earth"
+    ],
+    "source": "https://science.nasa.gov/jupiter/facts/"
+  },
+  {
+    "id": "sky-02",
+    "pack": "sky",
+    "category": "Space",
+    "prompt": "Which planet spins almost on its side?",
+    "correct": "Uranus",
+    "other": [
+      "Mars",
+      "Earth",
+      "Neptune"
+    ],
+    "source": "https://science.nasa.gov/uranus/facts/"
+  },
+  {
+    "id": "sky-03",
+    "pack": "sky",
+    "category": "Space",
+    "prompt": "Mercury is the hottest planet in our solar system.",
+    "correct": "False",
+    "other": [],
+    "source": "https://science.nasa.gov/venus/facts/"
+  },
+  {
+    "id": "sky-04",
+    "pack": "sky",
+    "category": "Space",
+    "prompt": "The far side of the Moon gets sunlight.",
+    "correct": "True",
+    "other": [],
+    "source": "https://science.nasa.gov/moon/facts/"
+  },
+  {
+    "id": "sky-05",
+    "pack": "sky",
+    "category": "Space",
+    "prompt": "Phobos and Deimos orbit which planet?",
+    "correct": "Mars",
+    "other": [
+      "Saturn",
+      "Neptune",
+      "Jupiter"
+    ],
+    "source": "https://science.nasa.gov/mars/facts/"
+  },
+  {
+    "id": "sea-01",
+    "pack": "sea",
+    "category": "Ocean",
+    "prompt": "Which ocean could fit all of Earth’s continents inside its basin?",
+    "correct": "Pacific",
+    "other": [
+      "Atlantic",
+      "Indian",
+      "Arctic"
+    ],
+    "source": "https://oceanservice.noaa.gov/facts/biggestocean.html"
+  },
+  {
+    "id": "sea-02",
+    "pack": "sea",
+    "category": "Ocean",
+    "prompt": "Corals are animals.",
+    "correct": "True",
+    "other": [],
+    "source": "https://oceanservice.noaa.gov/facts/coral.html"
+  },
+  {
+    "id": "sea-03",
+    "pack": "sea",
+    "category": "Ocean",
+    "prompt": "What’s the largest living fish in the ocean?",
+    "correct": "Whale shark",
+    "other": [
+      "Great white shark",
+      "Manta ray",
+      "Basking shark"
+    ],
+    "source": "https://oceanservice.noaa.gov/facts/bigfish.html"
+  },
+  {
+    "id": "sea-04",
+    "pack": "sea",
+    "category": "Ocean",
+    "prompt": "Dolphins breathe underwater through gills.",
+    "correct": "False",
+    "other": [],
+    "source": "https://oceanservice.noaa.gov/facts/dolphin.html"
+  },
+  {
+    "id": "sea-05",
+    "pack": "sea",
+    "category": "Ocean",
+    "prompt": "Where would you find Challenger Deep?",
+    "correct": "Mariana Trench",
+    "other": [
+      "Tonga Trench",
+      "Java Trench",
+      "Puerto Rico Trench"
+    ],
+    "source": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+  }
+]

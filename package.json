@@ -1,0 +1,20 @@
+{
+  "name": "trivia-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An offline, English-language trivia design prototype for one shared screen",
+  "scripts": {
+    "build": "tsc && node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "test:webkit": "npm run build && BROWSER=webkit node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2",
+    "typescript": "5.5.3"
+  }
+}
